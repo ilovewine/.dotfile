@@ -30,4 +30,5 @@
     "editor.linkedEditing": true,
     "workbench.browser.openLocalhostLinks": false,
     "chat.agent.sandbox.enabled": "on",
+    "makefile.configureOnOpen": true,
 }
